@@ -13,13 +13,25 @@
   /* ATENÇÃO: o rótulo abaixo pertence à conversão "Click_ComprarAmazon".
      Crie no Google Ads uma nova ação de conversão (ex.: Click_ComprarUICLAP)
      e substitua o valor de CONVERSION_SEND_TO pelo novo rótulo. */
-  const CONVERSION_SEND_TO = 'AW-837859766/744WCLXutuEaELbzwo8D';
+  const CONVERSION_SEND_TO = 'AW-837859766/Jzb3CPGZwMIdELbzwo8D';
 
   function trackBuy(origem){
     gtag('event', 'conversion', {'send_to': CONVERSION_SEND_TO, 'transaction_id': ''});
     gtag('event', 'clique_comprar_uiclap', {'origem': origem});
   }
 </script>
+
+<!-- Event snippet for Compra (1) conversion page -->
+<script>
+  gtag('event', 'conversion', {
+      'send_to': 'AW-837859766/Jzb3CPGZwMIdELbzwo8D',
+      'value': 1.0,
+      'currency': 'BRL',
+      'transaction_id': ''
+      // 'new_customer': true /* calculate dynamically, populate with true/false */,
+  });
+</script>
+
 
 
 <meta charset="UTF-8" />
