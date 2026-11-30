@@ -1,6 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-837859766"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-837859766');
+
+  /* ATENÇÃO: o rótulo abaixo pertence à conversão "Click_ComprarAmazon".
+     Crie no Google Ads uma nova ação de conversão (ex.: Click_ComprarUICLAP)
+     e substitua o valor de CONVERSION_SEND_TO pelo novo rótulo. */
+  const CONVERSION_SEND_TO = 'AW-837859766/744WCLXutuEaELbzwo8D';
+
+  function trackBuy(origem){
+    gtag('event', 'conversion', {'send_to': CONVERSION_SEND_TO, 'transaction_id': ''});
+    gtag('event', 'clique_comprar_uiclap', {'origem': origem});
+  }
+</script>
+
+
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Ciência de Dados: Da Teoria à Prática | Livro Impresso | Bruno Pimentel</title>
@@ -45,24 +66,7 @@
 </style>
 <noscript><style>.fade-in{opacity:1;transform:none}</style></noscript>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-837859766"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'AW-837859766');
 
-  /* ATENÇÃO: o rótulo abaixo pertence à conversão "Click_ComprarAmazon".
-     Crie no Google Ads uma nova ação de conversão (ex.: Click_ComprarUICLAP)
-     e substitua o valor de CONVERSION_SEND_TO pelo novo rótulo. */
-  const CONVERSION_SEND_TO = 'AW-837859766/744WCLXutuEaELbzwo8D';
-
-  function trackBuy(origem){
-    gtag('event', 'conversion', {'send_to': CONVERSION_SEND_TO, 'transaction_id': ''});
-    gtag('event', 'clique_comprar_uiclap', {'origem': origem});
-  }
-</script>
 </head>
 
 <body class="bg-gray-50 text-gray-800 font-sans antialiased pb-20 md:pb-0">
